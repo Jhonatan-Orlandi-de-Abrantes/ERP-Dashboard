@@ -1,0 +1,97 @@
+{
+  "saved_at": "2026-05-19T08:36:44",
+  "products": [
+    {
+      "name": "Cappuccino",
+      "price": 12.0,
+      "cost": 4.1,
+      "stock": 14,
+      "sold": 6
+    },
+    {
+      "name": "Pão de queijo",
+      "price": 6.5,
+      "cost": 2.1,
+      "stock": 11,
+      "sold": 9
+    },
+    {
+      "name": "Expresso",
+      "price": 8.0,
+      "cost": 2.3,
+      "stock": 20,
+      "sold": 0
+    },
+    {
+      "name": "Bolo de cenoura",
+      "price": 11.5,
+      "cost": 4.6,
+      "stock": 18,
+      "sold": 2
+    },
+    {
+      "name": "Sanduíche",
+      "price": 18.0,
+      "cost": 7.4,
+      "stock": 7,
+      "sold": 3
+    },
+    {
+      "name": "Chocolate quente",
+      "price": 10.5,
+      "cost": 3.2,
+      "stock": 9,
+      "sold": 11
+    }
+  ],
+  "sales": [
+    {
+      "timestamp": "2026-05-19T08:30:36",
+      "product": "Cappuccino",
+      "quantity": 1,
+      "payment_method": "Pix",
+      "total": 12.0,
+      "profit": 7.9
+    },
+    {
+      "timestamp": "2026-05-19T08:31:19",
+      "product": "Cappuccino",
+      "quantity": 5,
+      "payment_method": "Dinheiro",
+      "total": 60.0,
+      "profit": 39.5
+    },
+    {
+      "timestamp": "2026-05-19T08:31:40",
+      "product": "Pão de queijo",
+      "quantity": 9,
+      "payment_method": "Dinheiro",
+      "total": 58.5,
+      "profit": 39.6
+    },
+    {
+      "timestamp": "2026-05-19T08:31:46",
+      "product": "Bolo de cenoura",
+      "quantity": 2,
+      "payment_method": "Dinheiro",
+      "total": 23.0,
+      "profit": 13.8
+    },
+    {
+      "timestamp": "2026-05-19T08:31:50",
+      "product": "Sanduíche",
+      "quantity": 3,
+      "payment_method": "Dinheiro",
+      "total": 54.0,
+      "profit": 31.799999999999997
+    },
+    {
+      "timestamp": "2026-05-19T08:31:56",
+      "product": "Chocolate quente",
+      "quantity": 11,
+      "payment_method": "Dinheiro",
+      "total": 115.5,
+      "profit": 80.3
+    }
+  ]
+}
